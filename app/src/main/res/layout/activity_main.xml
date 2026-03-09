@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/id_logo"
+        android:layout_width="match_parent"
+        android:layout_height="272dp"
+        android:background="#10CDDC39"
+        app:srcCompat="@drawable/starsuckslogo" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="#25FFC107"
+        android:fontFamily="monospace"
+        android:lineSpacingExtra="10sp"
+        android:text="@string/MainHeading"
+        android:textAlignment="center"
+        android:textColor="@color/starGreen"
+        android:textColorLink="@color/starGreen"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <ImageView
+                android:id="@+id/id_sb1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/sb1" />
+
+            <ImageView
+                android:id="@+id/id_sb2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/sb2" />
+
+            <ImageView
+                android:id="@+id/id_sb3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/sb3" />
+
+            <ImageView
+                android:id="@+id/id_sb4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/sb4" />
+
+            <ImageView
+                android:id="@+id/id_sb5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/sb5" />
+
+            <ImageView
+                android:id="@+id/id_sb6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/sb6" />
+        </LinearLayout>
+    </ScrollView>
+
+
+    <!-- =================== End of main Linear Layout ====================== -->
+    </LinearLayout>
+

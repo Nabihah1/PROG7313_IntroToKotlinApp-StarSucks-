@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PROG(S)IntroToKotlin</string>
+    <string name="MainHeading" translatable="true">Welcome to StarSucks</string>
+
+</resources>
